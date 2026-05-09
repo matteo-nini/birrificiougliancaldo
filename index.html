@@ -1,46 +1,314 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="it">
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@400;600;700&display=swap"
-    rel="stylesheet">
-
-  <!-- Caricamento diretto del font personalizzato - percorso aggiornato -->
-  <style>
-    @font-face {
-      font-family: 'BirrificioBrand';
-      src: url('./BirrificioBrand.ttf') format('truetype');
-      font-weight: normal;
-      font-style: normal;
-      font-display: swap;
-    }
-
-    /* Classe di fallback esplicita per il font */
-    .brand-font {
-      font-family: 'BirrificioBrand', serif !important;
-    }
-
-    /* Classe per i link nella navbar con font personalizzato */
-    .nav-link {
-      font-family: 'BirrificioBrand', serif !important;
-      letter-spacing: 0.05em;
-    }
-  </style>
-
-  <title>Birrificio Ugliancaldo | Craft Brewery</title>
+  <title>Birrificio Ugliancaldo | Birrificio Artigianale</title>
   <meta name="description"
-    content="Craft brewery located in the beautiful Apuane Park, producing artisanal beers with local ingredients and traditional methods." />
+    content="Birrificio artigianale situato nel bellissimo Parco delle Apuane, che produce birre artigianali con ingredienti locali e metodi tradizionali." />
+  <link rel="icon" type="image/png" href="/public/favicon.png" />
+  <link rel="stylesheet" href="/css/style.css" />
 </head>
 
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
+
+  <!-- Navbar -->
+  <header>
+    <div class="container">
+      <div class="nav-inner">
+        <a href="/index.html" class="nav-logo" aria-label="Home">
+          <img src="/public/logo-birrificio-ugliancaldo.png" alt="Logo Birrificio Ugliancaldo" />
+          <span>Ugliancaldo</span>
+        </a>
+
+        <nav aria-label="Menu principale">
+          <ul class="nav-links">
+            <li><a href="/index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="/beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+            <li><a href="/about.html" data-i18n="nav.about">Chi siamo</a></li>
+            <li><a href="/visit.html" data-i18n="nav.visit">Visita</a></li>
+          </ul>
+          <div class="lang-controls">
+            <button class="lang-btn" data-lang-btn="it">IT</button>
+            <span class="lang-sep">|</span>
+            <button class="lang-btn" data-lang-btn="en">EN</button>
+          </div>
+        </nav>
+
+        <button class="menu-btn" aria-label="Apri menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" aria-label="Menu mobile">
+      <ul>
+        <li><a href="/index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="/beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+        <li><a href="/about.html" data-i18n="nav.about">Chi siamo</a></li>
+        <li><a href="/visit.html" data-i18n="nav.visit">Visita</a></li>
+      </ul>
+      <div class="mobile-lang">
+        <button data-lang-btn="it">Italiano</button>
+        <button data-lang-btn="en">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero">
+
+      <div class="hero-left">
+        <div class="hero-left-inner">
+          <img class="hero-logo" src="/public/logo-birrificio-ugliancaldo.png" alt="Logo Birrificio Ugliancaldo" />
+          <h1 class="hero-title">Birrificio Ugliancaldo</h1>
+          <p class="hero-sub">Birre artigianali dal cuore delle Alpi Apuane</p>
+          <div class="hero-cta">
+            <a href="/beers.html" class="btn btn-primary btn-lg" data-i18n="home.cta">Scopri le nostre birre</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-divider" aria-hidden="true">
+        <img src="/public/textures/divider-texture.svg" alt="" />
+      </div>
+
+      <div class="hero-right">
+        <div class="carousel" data-interval="6000" role="region" aria-label="Galleria immagini">
+          <div class="carousel-slide">
+            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/v1747505093/beers_bg_ugliancaldo.jpg"
+              alt="Birre Ugliancaldo" loading="eager" />
+          </div>
+          <div class="carousel-slide">
+            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/v1747505093/beers_bg_flowers.jpg"
+              alt="Birre Ugliancaldo tra i fiori" loading="lazy" />
+          </div>
+          <div class="carousel-slide">
+            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/v1747505093/beers_bg_wall.jpg"
+              alt="Birre Ugliancaldo sul muro" loading="lazy" />
+          </div>
+
+          <button class="carousel-btn prev" aria-label="Immagine precedente">
+            <svg viewBox="0 0 24 24">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button class="carousel-btn next" aria-label="Immagine successiva">
+            <svg viewBox="0 0 24 24">
+              <polyline points="9 6 15 12 9 18" />
+            </svg>
+          </button>
+
+          <div class="carousel-dots" aria-hidden="true">
+            <button class="carousel-dot" aria-label="Immagine 1"></button>
+            <button class="carousel-dot" aria-label="Immagine 2"></button>
+            <button class="carousel-dot" aria-label="Immagine 3"></button>
+          </div>
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="scroll-arrow" aria-hidden="true">
+        <a href="#intro">
+          <svg viewBox="0 0 24 24">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section id="intro" class="bg-white">
+      <div class="container text-center">
+        <div class="reveal">
+          <h2 class="section-title" data-i18n="home.intro.title">Benvenuti al Birrificio Ugliancaldo</h2>
+          <p style="max-width:700px;margin:1rem auto 2rem;font-size:1.05rem;color:var(--gray-700);line-height:1.8;"
+            data-i18n="home.intro.text">
+            Immerso nel pittoresco Parco delle Apuane…
+          </p>
+          <a href="/about.html" class="btn btn-outline" data-i18n="learnMore">Scopri di Più</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Beers -->
+    <section class="bg-gray">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="home.featured.title">Le Nostre Birre Signature</h2>
+          <p class="section-subtitle" data-i18n="home.featured.subtitle">Scopri la nostra selezione artigianale</p>
+        </div>
+
+        <div class="beer-preview-grid">
+          <a href="/beers.html#salvan" class="beer-preview reveal delay-1">
+            <div class="beer-preview-img" style="background:#8d453b;">
+              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Salvan"
+                loading="lazy" />
+            </div>
+            <div class="beer-preview-info">
+              <div class="beer-preview-name" data-i18n="beer.salvan.name">Salvan</div>
+              <div class="beer-preview-type" data-i18n="beer.salvan.type">Birra alle Castagne</div>
+            </div>
+          </a>
+
+          <a href="/beers.html#mazzolesa" class="beer-preview reveal delay-2">
+            <div class="beer-preview-img" style="background:#72b380;">
+              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/mazzolesa_bg_rock.jpg" alt="Mazzolesa"
+                loading="lazy" />
+            </div>
+            <div class="beer-preview-info">
+              <div class="beer-preview-name" data-i18n="beer.mazzolesa.name">Mazzolesa</div>
+              <div class="beer-preview-type" data-i18n="beer.mazzolesa.type">IPA</div>
+            </div>
+          </a>
+
+          <a href="/beers.html#canalata" class="beer-preview reveal delay-2">
+            <div class="beer-preview-img" style="background:#eac657;">
+              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/canalata_bg_rock.jpg" alt="Canalata"
+                loading="lazy" />
+            </div>
+            <div class="beer-preview-info">
+              <div class="beer-preview-name" data-i18n="beer.canalata.name">Canalata</div>
+              <div class="beer-preview-type" data-i18n="beer.canalata.type">Bionda</div>
+            </div>
+          </a>
+
+          <a href="/beers.html#cambra" class="beer-preview reveal delay-3">
+            <div class="beer-preview-img" style="background:#d67745;">
+              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Cambra"
+                loading="lazy" />
+            </div>
+            <div class="beer-preview-info">
+              <div class="beer-preview-name" data-i18n="beer.cambra.name">Cambra</div>
+              <div class="beer-preview-type" data-i18n="beer.cambra.type">APA Ambrata</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="text-center mt-10 reveal">
+          <a href="/beers.html" class="btn btn-primary" data-i18n="viewAll">Vedi Tutte le Birre</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="bg-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="home.location.title">Visita il Nostro Birrificio</h2>
+        </div>
+        <div class="two-col">
+          <div class="reveal-left">
+            <p data-i18n="home.location.text">
+              Vieni a vivere la bellezza della nostra location…
+            </p>
+            <a href="/visit.html" class="btn btn-outline" style="margin-top:1.5rem;" data-i18n="learnMore">Scopri di
+              Più</a>
+          </div>
+          <div class="reveal-right">
+            <div class="map-wrap">
+              <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=10.1489%2C44.1044%2C10.2089%2C44.1644&amp;layer=mapnik&amp;marker=44.1344%2C10.1789"
+                title="Posizione Birrificio Ugliancaldo" loading="lazy" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 8c0-3.3 2.7-6 6-6s6 2.7 6 6c0 2.2-1.2 4.2-3 5.3V20a3 3 0 0 1-6 0v-6.7C6.2 12.2 5 10.2 5 8z" />
+            </svg>
+            <span>Birrificio Ugliancaldo</span>
+          </div>
+          <p class="footer-desc" data-i18n="footer.desc">Birrificio artigianale nel Parco delle Apuane.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.links">Link Rapidi</h3>
+          <ul class="footer-links">
+            <li><a href="/index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="/beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+            <li><a href="/about.html" data-i18n="nav.about">Chi siamo</a></li>
+            <li><a href="/visit.html" data-i18n="nav.visit">Visita</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.beers-col">Le Nostre Birre</h3>
+          <ul class="footer-links">
+            <li><a href="/beers.html#salvan">Salvan – <span data-i18n="beer.salvan.type">Birra alle Castagne</span></a>
+            </li>
+            <li><a href="/beers.html#mazzolesa">Mazzolesa – IPA</a></li>
+            <li><a href="/beers.html#canalata">Canalata – <span data-i18n="beer.canalata.type">Bionda</span></a></li>
+            <li><a href="/beers.html#cambra">Cambra – <span data-i18n="beer.cambra.type">APA Ambrata</span></a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.contact-col">Contatti</h3>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Ugliancaldo, Toscana, Italia</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>+39 388 8490145</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <a href="mailto:birrificiougliancaldo@gmail.com">birrificiougliancaldo@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Birrificio Ugliancaldo. <span data-i18n="footer.rights">Tutti i Diritti
+            Riservati</span>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 
 </html>

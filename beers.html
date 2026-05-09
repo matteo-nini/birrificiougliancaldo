@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le Nostre Birre | Birrificio Ugliancaldo</title>
+    <meta name="description"
+        content="Scopri la nostra selezione di birre artigianali: Salvan, Mazzolesa, Canalata e Cambra." />
+    <link rel="icon" type="image/png" href="/public/favicon.png" />
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="/index.html" class="nav-logo" aria-label="Home">
+                    <img src="/public/logo-birrificio-ugliancaldo.png" alt="Logo Birrificio Ugliancaldo" />
+                    <span>Ugliancaldo</span>
+                </a>
+
+                <nav aria-label="Menu principale">
+                    <ul class="nav-links">
+                        <li><a href="/index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="/beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                        <li><a href="/about.html" data-i18n="nav.about">Chi siamo</a></li>
+                        <li><a href="/visit.html" data-i18n="nav.visit">Visita</a></li>
+                    </ul>
+                    <div class="lang-controls">
+                        <button class="lang-btn" data-lang-btn="it">IT</button>
+                        <span class="lang-sep">|</span>
+                        <button class="lang-btn" data-lang-btn="en">EN</button>
+                    </div>
+                </nav>
+
+                <button class="menu-btn" aria-label="Apri menu" aria-expanded="false">
+                    <svg viewBox="0 0 24 24">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-nav" aria-label="Menu mobile">
+            <ul>
+                <li><a href="/index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="/beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                <li><a href="/about.html" data-i18n="nav.about">Chi siamo</a></li>
+                <li><a href="/visit.html" data-i18n="nav.visit">Visita</a></li>
+            </ul>
+            <div class="mobile-lang">
+                <button data-lang-btn="it">Italiano</button>
+                <button data-lang-btn="en">English</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Hero -->
+        <div class="page-hero">
+            <div class="container">
+                <h1 data-i18n="beers.title">Le Nostre Birre</h1>
+                <p data-i18n="beers.subtitle">Create con passione e ingredienti locali</p>
+            </div>
+        </div>
+
+        <!-- Beer Cards -->
+        <section class="bg-white">
+            <div class="container">
+                <div class="beer-grid">
+
+                    <!-- Salvan -->
+                    <article id="salvan" class="beer-card reveal">
+                        <div class="beer-card-img" style="background:#8d453b;">
+                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Salvan"
+                                loading="lazy" />
+                        </div>
+                        <div class="beer-card-body">
+                            <h2 class="beer-card-name" data-i18n="beer.salvan.name">Salvan</h2>
+                            <p class="beer-card-type" data-i18n="beer.salvan.type">Birra alle Castagne</p>
+                            <p class="beer-card-desc" data-i18n="beer.salvan.description">
+                                Birra bionda ad alta fermentazione alle castagne di Ugliancaldo…
+                            </p>
+                            <p class="beer-card-tasting" data-i18n="beer.salvan.tasting">
+                                Note di castagna, caramello e spezie sottili con un finale morbido.
+                            </p>
+                            <div class="beer-stats">
+                                <span class="beer-stat" data-i18n="beer.salvan.abv">ABV: 6.5%</span>
+                                <span class="beer-stat" data-i18n="beer.salvan.ibu">IBU: 25</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Mazzolesa -->
+                    <article id="mazzolesa" class="beer-card reveal delay-1">
+                        <div class="beer-card-img" style="background:#72b380;">
+                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/mazzolesa_bg_rock.jpg"
+                                alt="Mazzolesa" loading="lazy" />
+                        </div>
+                        <div class="beer-card-body">
+                            <h2 class="beer-card-name" data-i18n="beer.mazzolesa.name">Mazzolesa</h2>
+                            <p class="beer-card-type" data-i18n="beer.mazzolesa.type">IPA</p>
+                            <p class="beer-card-desc" data-i18n="beer.mazzolesa.description">
+                                Birra IPA ad alta fermentazione…
+                            </p>
+                            <p class="beer-card-tasting" data-i18n="beer.mazzolesa.tasting">
+                                Erbacea, fresca, con sentori di agrumi e pino. Finale pulito.
+                            </p>
+                            <div class="beer-stats">
+                                <span class="beer-stat" data-i18n="beer.mazzolesa.abv">ABV: 5.2%</span>
+                                <span class="beer-stat" data-i18n="beer.mazzolesa.ibu">IBU: 20</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Canalata -->
+                    <article id="canalata" class="beer-card reveal">
+                        <div class="beer-card-img" style="background:#eac657;">
+                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/canalata_bg_rock.jpg"
+                                alt="Canalata" loading="lazy" />
+                        </div>
+                        <div class="beer-card-body">
+                            <h2 class="beer-card-name" data-i18n="beer.canalata.name">Canalata</h2>
+                            <p class="beer-card-type" data-i18n="beer.canalata.type">Bionda</p>
+                            <p class="beer-card-desc" data-i18n="beer.canalata.description">
+                                Birra bionda ad alta fermentazione…
+                            </p>
+                            <p class="beer-card-tasting" data-i18n="beer.canalata.tasting">
+                                Pulita, croccante, con un maltato equilibrato e un delicato aroma di luppolo.
+                            </p>
+                            <div class="beer-stats">
+                                <span class="beer-stat" data-i18n="beer.canalata.abv">ABV: 4.8%</span>
+                                <span class="beer-stat" data-i18n="beer.canalata.ibu">IBU: 22</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Cambra -->
+                    <article id="cambra" class="beer-card reveal delay-1">
+                        <div class="beer-card-img" style="background:#d67745;">
+                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Cambra"
+                                loading="lazy" />
+                        </div>
+                        <div class="beer-card-body">
+                            <h2 class="beer-card-name" data-i18n="beer.cambra.name">Cambra</h2>
+                            <p class="beer-card-type" data-i18n="beer.cambra.type">APA Ambrata</p>
+                            <p class="beer-card-desc" data-i18n="beer.cambra.description">
+                                Birra APA ambrata ad alta fermentazione…
+                            </p>
+                            <p class="beer-card-tasting" data-i18n="beer.cambra.tasting">
+                                Agrumi, pino, con un robusto carattere luppolato e un finale secco.
+                            </p>
+                            <div class="beer-stats">
+                                <span class="beer-stat" data-i18n="beer.cambra.abv">ABV: 6.8%</span>
+                                <span class="beer-stat" data-i18n="beer.cambra.ibu">IBU: 65</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M5 8c0-3.3 2.7-6 6-6s6 2.7 6 6c0 2.2-1.2 4.2-3 5.3V20a3 3 0 0 1-6 0v-6.7C6.2 12.2 5 10.2 5 8z" />
+                        </svg>
+                        <span>Birrificio Ugliancaldo</span>
+                    </div>
+                    <p class="footer-desc" data-i18n="footer.desc">Birrificio artigianale nel Parco delle Apuane.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3 data-i18n="footer.links">Link Rapidi</h3>
+                    <ul class="footer-links">
+                        <li><a href="/index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="/beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                        <li><a href="/about.html" data-i18n="nav.about">Chi siamo</a></li>
+                        <li><a href="/visit.html" data-i18n="nav.visit">Visita</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 data-i18n="footer.beers-col">Le Nostre Birre</h3>
+                    <ul class="footer-links">
+                        <li><a href="#salvan">Salvan – <span data-i18n="beer.salvan.type">Birra alle Castagne</span></a>
+                        </li>
+                        <li><a href="#mazzolesa">Mazzolesa – IPA</a></li>
+                        <li><a href="#canalata">Canalata – <span data-i18n="beer.canalata.type">Bionda</span></a></li>
+                        <li><a href="#cambra">Cambra – <span data-i18n="beer.cambra.type">APA Ambrata</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 data-i18n="footer.contact-col">Contatti</h3>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Ugliancaldo, Toscana, Italia</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        <span>+39 388 8490145</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <a href="mailto:birrificiougliancaldo@gmail.com">birrificiougliancaldo@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> Birrificio Ugliancaldo. <span data-i18n="footer.rights">Tutti i Diritti
+                        Riservati</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
