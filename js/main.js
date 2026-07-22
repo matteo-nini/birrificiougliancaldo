@@ -2,6 +2,7 @@ const translations = {
   it: {
     'nav.home': 'Home',
     'nav.beers': 'Le nostre birre',
+    'nav.agriturismo': 'Agriturismo',
     'nav.about': 'Chi siamo',
     'nav.visit': 'Visita',
 
@@ -9,12 +10,18 @@ const translations = {
     'home.intro.text': "Immerso nel pittoresco Parco delle Apuane, il nostro birrificio produce birre distinctive che catturano l'essenza del nostro territorio montano e delle pure sorgenti d'acqua. Ogni birra è realizzata con passione e senza compromessi.",
     'home.featured.title': 'Le Nostre Birre Signature',
     'home.featured.subtitle': 'Scopri la nostra selezione artigianale',
+    'home.agriturismo.title': 'Fermati a Dormire',
+    'home.agriturismo.text': 'Accanto al birrificio, il nostro piccolo agriturismo di famiglia ti aspetta per un soggiorno lento tra le Alpi Apuane.',
+    'home.agriturismo.cta': "Scopri l'Agriturismo",
     'home.location.title': 'Visita il Nostro Birrificio',
     'home.location.text': "Vieni a vivere la bellezza della nostra location e assaggia le nostre birre alla fonte. Situato in un ambiente naturale incontaminato, il nostro birrificio offre un'esperienza di degustazione unica.",
     'home.cta': 'Scopri le nostre birre',
 
     'beers.title': 'Le Nostre Birre',
     'beers.subtitle': 'Create con passione e ingredienti locali',
+    'beers.shop.title': 'Presto Disponibili Online',
+    'beers.shop.text': 'Stiamo preparando la vendita diretta delle nostre birre. Nel frattempo vieni a trovarci al birrificio o scrivici per un ordine.',
+    'beers.shop.cta': 'Scrivici',
     'beer.salvan.name': 'Salvan',
     'beer.salvan.type': 'Birra alle Castagne',
     'beer.salvan.description': 'Birra bionda ad alta fermentazione alle castagne di Ugliancaldo, essiccate come da tradizione, prodotta con metodo artigianale, non filtrata, non pastorizzata, senza addittivi aggiunti.',
@@ -49,6 +56,30 @@ const translations = {
     'about.process.title': 'Il Nostro Processo',
     'about.process.text': "Combiniamo metodi di birrificazione tradizionali con rispetto per la natura, utilizzando ingredienti locali quando possibile. Tutte le nostre birre sono non filtrate, non pastorizzate e prive di additivi.",
 
+    'agriturismo.title': "L'Agriturismo",
+    'agriturismo.subtitle': 'Dormi tra le montagne, a due passi dal birrificio',
+    'agriturismo.story.title': 'Una Casa tra le Alpi Apuane',
+    'agriturismo.story.text': "Accanto al birrificio, nello stesso borgo di Ugliancaldo, abbiamo aperto le porte di un piccolo agriturismo di famiglia. Poche camere, ritmi lenti, e la possibilità di svegliarsi a un passo dalle sorgenti che usiamo per le nostre birre.",
+    'agriturismo.rooms.title': 'Le Camere',
+    'agriturismo.rooms.subtitle': 'Presto disponibili per la prenotazione diretta',
+    'agriturismo.rooms.placeholder': 'Contenuto di esempio',
+    'agriturismo.room1.name': 'Camera Salván',
+    'agriturismo.room1.desc': 'Descrizione e foto della camera in arrivo.',
+    'agriturismo.room2.name': 'Camera Mazzolesa',
+    'agriturismo.room2.desc': 'Descrizione e foto della camera in arrivo.',
+    'agriturismo.room3.name': 'Camera Canalata',
+    'agriturismo.room3.desc': 'Descrizione e foto della camera in arrivo.',
+    'agriturismo.rooms.cta': 'Contattaci per Prenotare',
+    'agriturismo.trails.title': 'Percorsi ed Escursioni',
+    'agriturismo.trails.subtitle': "Dall'agriturismo ai punti di interesse delle Alpi Apuane",
+    'agriturismo.trails.placeholder': 'Dati da confermare',
+    'agriturismo.trail1.name': "Sentiero per il Pizzo d'Uccello",
+    'agriturismo.trail1.stat': 'Distanza e dislivello da confermare',
+    'agriturismo.trail2.name': 'Sentiero per Equi Terme',
+    'agriturismo.trail2.stat': 'Distanza e dislivello da confermare',
+    'agriturismo.trail3.name': 'Anello di Ugliancaldo',
+    'agriturismo.trail3.stat': 'Distanza e dislivello da confermare',
+
     'visit.title': 'Visitaci',
     'visit.subtitle': "Vivi l'esperienza del nostro birrificio e dei dintorni",
     'visit.location.title': 'Dove Siamo',
@@ -80,6 +111,7 @@ const translations = {
   en: {
     'nav.home': 'Home',
     'nav.beers': 'Our Beers',
+    'nav.agriturismo': 'Farm Stay',
     'nav.about': 'About Us',
     'nav.visit': 'Visit Us',
 
@@ -87,12 +119,18 @@ const translations = {
     'home.intro.text': "Located in the scenic Apuane Park, our brewery creates distinctive beers that capture the essence of our mountain terrain and pure water sources. Every beer is crafted with passion and without compromises.",
     'home.featured.title': 'Our Signature Beers',
     'home.featured.subtitle': 'Discover our artisanal selection',
+    'home.agriturismo.title': 'Stay the Night',
+    'home.agriturismo.text': "Right next to the brewery, our small family-run farm stay is waiting for a slow night among the Apuan Alps.",
+    'home.agriturismo.cta': 'Discover the Farm Stay',
     'home.location.title': 'Visit Our Brewery',
     'home.location.text': "Come experience the beauty of our location and taste our beers at their source. Located in a pristine natural environment, our brewery offers a unique tasting experience.",
     'home.cta': 'Discover our beers',
 
     'beers.title': 'Our Beers',
     'beers.subtitle': 'Crafted with passion and local ingredients',
+    'beers.shop.title': 'Coming Soon Online',
+    'beers.shop.text': "We're setting up direct online sales. In the meantime, visit us at the brewery or drop us a line to order.",
+    'beers.shop.cta': 'Get in Touch',
     'beer.salvan.name': 'Salvan',
     'beer.salvan.type': 'Chestnut Beer',
     'beer.salvan.description': 'A blonde high-fermentation beer made with chestnuts from Ugliancaldo, dried according to tradition. Produced using artisanal methods, unfiltered, unpasteurized, with no added additives.',
@@ -126,6 +164,30 @@ const translations = {
     'about.location.text': "Nestled at the foot of Pizzo d'Uccello and a short hike from Equi Terme, our brewery draws inspiration and ingredients from the pristine natural surroundings of the Apuan Alps.",
     'about.process.title': 'Our Process',
     'about.process.text': "We combine traditional brewing methods with respect for nature, using locally sourced ingredients whenever possible. All our beers are unfiltered, unpasteurized, and free from additives.",
+
+    'agriturismo.title': 'The Farm Stay',
+    'agriturismo.subtitle': 'Sleep among the mountains, steps from the brewery',
+    'agriturismo.story.title': 'A Home in the Apuan Alps',
+    'agriturismo.story.text': "Right beside the brewery, in the same village of Ugliancaldo, we've opened the doors of a small family-run farm stay. A handful of rooms, a slow pace, and mornings that begin a few steps from the springs we brew with.",
+    'agriturismo.rooms.title': 'The Rooms',
+    'agriturismo.rooms.subtitle': 'Coming soon for direct booking',
+    'agriturismo.rooms.placeholder': 'Sample content',
+    'agriturismo.room1.name': 'Salván Room',
+    'agriturismo.room1.desc': 'Room description and photos coming soon.',
+    'agriturismo.room2.name': 'Mazzolesa Room',
+    'agriturismo.room2.desc': 'Room description and photos coming soon.',
+    'agriturismo.room3.name': 'Canalata Room',
+    'agriturismo.room3.desc': 'Room description and photos coming soon.',
+    'agriturismo.rooms.cta': 'Contact Us to Book',
+    'agriturismo.trails.title': 'Trails & Hikes',
+    'agriturismo.trails.subtitle': "From the farm stay to the Apuan Alps' points of interest",
+    'agriturismo.trails.placeholder': 'Details to be confirmed',
+    'agriturismo.trail1.name': "Trail to Pizzo d'Uccello",
+    'agriturismo.trail1.stat': 'Distance and elevation to be confirmed',
+    'agriturismo.trail2.name': 'Trail to Equi Terme',
+    'agriturismo.trail2.stat': 'Distance and elevation to be confirmed',
+    'agriturismo.trail3.name': 'Ugliancaldo Loop',
+    'agriturismo.trail3.stat': 'Distance and elevation to be confirmed',
 
     'visit.title': 'Visit Us',
     'visit.subtitle': 'Experience our brewery and surroundings',
@@ -176,6 +238,7 @@ function applyTranslations() {
   const titleMap = {
     '/index.html': { it: 'Birrificio Ugliancaldo | Birrificio Artigianale', en: 'Birrificio Ugliancaldo | Craft Brewery' },
     '/beers.html': { it: 'Le Nostre Birre | Birrificio Ugliancaldo', en: 'Our Beers | Birrificio Ugliancaldo' },
+    '/agriturismo.html': { it: "L'Agriturismo | Birrificio Ugliancaldo", en: 'The Farm Stay | Birrificio Ugliancaldo' },
     '/about.html': { it: 'Chi Siamo | Birrificio Ugliancaldo', en: 'About Us | Birrificio Ugliancaldo' },
     '/visit.html': { it: 'Visitaci | Birrificio Ugliancaldo', en: 'Visit Us | Birrificio Ugliancaldo' },
   };
@@ -192,8 +255,6 @@ function setLang(lang) {
 
 function initNav() {
   const header = document.querySelector('header');
-  const logo = header && header.querySelector('.nav-logo');
-  const isHome = window.location.pathname === '/' || window.location.pathname.endsWith('/index.html');
 
   const currentPath = window.location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('.nav-links a, .mobile-nav a').forEach(a => {
@@ -204,22 +265,10 @@ function initNav() {
 
   if (!header) return;
 
-  if (!isHome) {
-    header.classList.add('solid');
-    if (logo) logo.classList.add('visible');
-    return;
-  }
-
-  header.classList.add('home-top');
-
   const handleScroll = () => {
-    const scrolled = window.scrollY > 50;
-    const pastHero = window.scrollY > window.innerHeight * 0.9;
-    header.classList.toggle('scrolled', scrolled);
-    header.classList.toggle('home-top', !scrolled);
-    if (logo) logo.classList.toggle('visible', pastHero);
+    header.classList.toggle('scrolled', window.scrollY > 50);
   };
-
+  handleScroll();
   window.addEventListener('scroll', handleScroll, { passive: true });
 
   const menuBtn = header.querySelector('.menu-btn');

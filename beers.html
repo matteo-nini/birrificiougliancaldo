@@ -26,6 +26,7 @@
                     <ul class="nav-links">
                         <li><a href="index.html" data-i18n="nav.home">Home</a></li>
                         <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                        <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
                         <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
                         <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
                     </ul>
@@ -50,6 +51,7 @@
             <ul>
                 <li><a href="index.html" data-i18n="nav.home">Home</a></li>
                 <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
                 <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
                 <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
             </ul>
@@ -64,6 +66,7 @@
 
         <!-- Page Hero -->
         <div class="page-hero">
+            <img class="mark-watermark" src="public/logo-birrificio-ugliancaldo.png" alt="" aria-hidden="true" />
             <div class="container">
                 <h1 data-i18n="beers.title">Le Nostre Birre</h1>
                 <p data-i18n="beers.subtitle">Create con passione e ingredienti locali</p>
@@ -71,15 +74,14 @@
         </div>
 
         <!-- Beer Cards -->
-        <section class="bg-white">
+        <section class="bg-paper">
             <div class="container">
                 <div class="beer-grid">
 
                     <!-- Salvan -->
-                    <article id="salvan" class="beer-card reveal">
-                        <div class="beer-card-img" style="background:#8d453b;">
-                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Salvan"
-                                loading="lazy" />
+                    <article id="salvan" class="beer-card reveal" style="--beer-color:var(--salvan);">
+                        <div class="beer-card-img">
+                            <img src="public/img/beers/salvan.jpg" alt="Salván" loading="lazy" />
                         </div>
                         <div class="beer-card-body">
                             <h2 class="beer-card-name" data-i18n="beer.salvan.name">Salvan</h2>
@@ -98,10 +100,9 @@
                     </article>
 
                     <!-- Mazzolesa -->
-                    <article id="mazzolesa" class="beer-card reveal delay-1">
-                        <div class="beer-card-img" style="background:#72b380;">
-                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/mazzolesa_bg_rock.jpg"
-                                alt="Mazzolesa" loading="lazy" />
+                    <article id="mazzolesa" class="beer-card reveal delay-1" style="--beer-color:var(--mazzolesa);">
+                        <div class="beer-card-img">
+                            <img src="public/img/beers/mazzolesa.jpg" alt="Mazzolesa" loading="lazy" />
                         </div>
                         <div class="beer-card-body">
                             <h2 class="beer-card-name" data-i18n="beer.mazzolesa.name">Mazzolesa</h2>
@@ -120,10 +121,9 @@
                     </article>
 
                     <!-- Canalata -->
-                    <article id="canalata" class="beer-card reveal">
-                        <div class="beer-card-img" style="background:#eac657;">
-                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/canalata_bg_rock.jpg"
-                                alt="Canalata" loading="lazy" />
+                    <article id="canalata" class="beer-card reveal" style="--beer-color:var(--canalata);">
+                        <div class="beer-card-img">
+                            <img src="public/img/beers/canalata.jpg" alt="Canalata" loading="lazy" />
                         </div>
                         <div class="beer-card-body">
                             <h2 class="beer-card-name" data-i18n="beer.canalata.name">Canalata</h2>
@@ -142,10 +142,9 @@
                     </article>
 
                     <!-- Cambra -->
-                    <article id="cambra" class="beer-card reveal delay-1">
-                        <div class="beer-card-img" style="background:#d67745;">
-                            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Cambra"
-                                loading="lazy" />
+                    <article id="cambra" class="beer-card reveal delay-1" style="--beer-color:var(--cambra);">
+                        <div class="beer-card-img">
+                            <img src="public/img/beers/cambra.jpg" alt="Cambra" loading="lazy" />
                         </div>
                         <div class="beer-card-body">
                             <h2 class="beer-card-name" data-i18n="beer.cambra.name">Cambra</h2>
@@ -164,6 +163,15 @@
                     </article>
 
                 </div>
+
+                <div class="shop-teaser reveal">
+                    <h3 data-i18n="beers.shop.title">Presto Disponibili Online</h3>
+                    <p data-i18n="beers.shop.text">
+                        Stiamo preparando la vendita diretta delle nostre birre. Nel frattempo vieni a trovarci al
+                        birrificio o scrivici per un ordine.
+                    </p>
+                    <a href="visit.html#contatto" class="btn btn-primary" data-i18n="beers.shop.cta">Scrivici</a>
+                </div>
             </div>
         </section>
 
@@ -175,10 +183,7 @@
             <div class="footer-grid">
                 <div>
                     <div class="footer-brand">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path
-                                d="M5 8c0-3.3 2.7-6 6-6s6 2.7 6 6c0 2.2-1.2 4.2-3 5.3V20a3 3 0 0 1-6 0v-6.7C6.2 12.2 5 10.2 5 8z" />
-                        </svg>
+                        <img src="public/logo-birrificio-ugliancaldo.png" alt="" aria-hidden="true" />
                         <span>Birrificio Ugliancaldo</span>
                     </div>
                     <p class="footer-desc" data-i18n="footer.desc">Birrificio artigianale nel Parco delle Apuane.</p>
@@ -203,6 +208,7 @@
                     <ul class="footer-links">
                         <li><a href="index.html" data-i18n="nav.home">Home</a></li>
                         <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                        <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
                         <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
                         <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
                     </ul>

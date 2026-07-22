@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L'Agriturismo | Birrificio Ugliancaldo</title>
+    <meta name="description"
+        content="L'agriturismo del Birrificio Ugliancaldo: camere tra le Alpi Apuane, a due passi dal birrificio, con percorsi ed escursioni nei dintorni." />
+    <link rel="icon" type="image/png" href="public/favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="nav-logo" aria-label="Home">
+                    <img src="public/logo-birrificio-ugliancaldo.png" alt="Logo Birrificio Ugliancaldo" />
+                    <span>Ugliancaldo</span>
+                </a>
+
+                <nav aria-label="Menu principale">
+                    <ul class="nav-links">
+                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                        <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
+                        <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
+                    </ul>
+                    <div class="lang-controls">
+                        <button class="lang-btn" data-lang-btn="it">IT</button>
+                        <span class="lang-sep">|</span>
+                        <button class="lang-btn" data-lang-btn="en">EN</button>
+                    </div>
+                </nav>
+
+                <button class="menu-btn" aria-label="Apri menu" aria-expanded="false">
+                    <svg viewBox="0 0 24 24">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-nav" aria-label="Menu mobile">
+            <ul>
+                <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
+                <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
+                <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
+            </ul>
+            <div class="mobile-lang">
+                <button data-lang-btn="it">Italiano</button>
+                <button data-lang-btn="en">English</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Hero -->
+        <div class="page-hero">
+            <img class="mark-watermark" src="public/logo-birrificio-ugliancaldo.png" alt="" aria-hidden="true" />
+            <div class="container">
+                <h1 data-i18n="agriturismo.title">L'Agriturismo</h1>
+                <p data-i18n="agriturismo.subtitle">Dormi tra le montagne, a due passi dal birrificio</p>
+            </div>
+        </div>
+
+        <!-- Storia -->
+        <section class="bg-paper">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title" data-i18n="agriturismo.story.title">Una Casa tra le Alpi Apuane</h2>
+                </div>
+                <div class="two-col">
+                    <div class="reveal-left">
+                        <p data-i18n="agriturismo.story.text">
+                            Accanto al birrificio, nello stesso borgo di Ugliancaldo, abbiamo aperto le porte di un
+                            piccolo agriturismo di famiglia. Poche camere, ritmi lenti, e la possibilità di
+                            svegliarsi a un passo dalle sorgenti che usiamo per le nostre birre.
+                        </p>
+                        <a href="visit.html#contatto" class="btn btn-outline" style="margin-top:1.5rem;"
+                            data-i18n="agriturismo.rooms.cta">Contattaci per Prenotare</a>
+                    </div>
+                    <div class="reveal-right">
+                        <img src="public/img/hero/village.jpg" alt="Il borgo di Ugliancaldo" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Camere -->
+        <section id="camere" class="bg-stone">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title" data-i18n="agriturismo.rooms.title">Le Camere</h2>
+                    <p class="section-subtitle" data-i18n="agriturismo.rooms.subtitle">Presto disponibili per la
+                        prenotazione diretta</p>
+                </div>
+
+                <div class="room-grid">
+                    <div class="placeholder-card reveal delay-1">
+                        <span class="placeholder-tag" data-i18n="agriturismo.rooms.placeholder">Contenuto di
+                            esempio</span>
+                        <h3 data-i18n="agriturismo.room1.name">Camera Salván</h3>
+                        <p data-i18n="agriturismo.room1.desc">Descrizione e foto della camera in arrivo.</p>
+                    </div>
+                    <div class="placeholder-card reveal delay-2">
+                        <span class="placeholder-tag" data-i18n="agriturismo.rooms.placeholder">Contenuto di
+                            esempio</span>
+                        <h3 data-i18n="agriturismo.room2.name">Camera Mazzolesa</h3>
+                        <p data-i18n="agriturismo.room2.desc">Descrizione e foto della camera in arrivo.</p>
+                    </div>
+                    <div class="placeholder-card reveal delay-3">
+                        <span class="placeholder-tag" data-i18n="agriturismo.rooms.placeholder">Contenuto di
+                            esempio</span>
+                        <h3 data-i18n="agriturismo.room3.name">Camera Canalata</h3>
+                        <p data-i18n="agriturismo.room3.desc">Descrizione e foto della camera in arrivo.</p>
+                    </div>
+                </div>
+
+                <div class="rooms-cta reveal">
+                    <a href="visit.html#contatto" class="btn btn-primary" data-i18n="agriturismo.rooms.cta">Contattaci
+                        per Prenotare</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Percorsi -->
+        <section id="percorsi" class="bg-paper">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title" data-i18n="agriturismo.trails.title">Percorsi ed Escursioni</h2>
+                    <p class="section-subtitle" data-i18n="agriturismo.trails.subtitle">Dall'agriturismo ai punti di
+                        interesse delle Alpi Apuane</p>
+                </div>
+
+                <div class="trail-grid">
+                    <div class="placeholder-card reveal delay-1">
+                        <span class="placeholder-tag" data-i18n="agriturismo.trails.placeholder">Dati da
+                            confermare</span>
+                        <h3 data-i18n="agriturismo.trail1.name">Sentiero per il Pizzo d'Uccello</h3>
+                        <div class="trail-stat" data-i18n="agriturismo.trail1.stat">Distanza e dislivello da
+                            confermare</div>
+                    </div>
+                    <div class="placeholder-card reveal delay-2">
+                        <span class="placeholder-tag" data-i18n="agriturismo.trails.placeholder">Dati da
+                            confermare</span>
+                        <h3 data-i18n="agriturismo.trail2.name">Sentiero per Equi Terme</h3>
+                        <div class="trail-stat" data-i18n="agriturismo.trail2.stat">Distanza e dislivello da
+                            confermare</div>
+                    </div>
+                    <div class="placeholder-card reveal delay-3">
+                        <span class="placeholder-tag" data-i18n="agriturismo.trails.placeholder">Dati da
+                            confermare</span>
+                        <h3 data-i18n="agriturismo.trail3.name">Anello di Ugliancaldo</h3>
+                        <div class="trail-stat" data-i18n="agriturismo.trail3.stat">Distanza e dislivello da
+                            confermare</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="public/logo-birrificio-ugliancaldo.png" alt="" aria-hidden="true" />
+                        <span>Birrificio Ugliancaldo</span>
+                    </div>
+                    <p class="footer-desc" data-i18n="footer.desc">Birrificio artigianale nel Parco delle Apuane.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3 data-i18n="footer.links">Link Rapidi</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+                        <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
+                        <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 data-i18n="footer.beers-col">Le Nostre Birre</h3>
+                    <ul class="footer-links">
+                        <li><a href="beers.html#salvan">Salvan – <span data-i18n="beer.salvan.type">Birra alle
+                                    Castagne</span></a></li>
+                        <li><a href="beers.html#mazzolesa">Mazzolesa – IPA</a></li>
+                        <li><a href="beers.html#canalata">Canalata – <span
+                                    data-i18n="beer.canalata.type">Bionda</span></a></li>
+                        <li><a href="beers.html#cambra">Cambra – <span data-i18n="beer.cambra.type">APA
+                                    Ambrata</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 data-i18n="footer.contact-col">Contatti</h3>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Ugliancaldo, Toscana, Italia</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        <span>+39 388 8490145</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <a href="mailto:birrificiougliancaldo@gmail.com">birrificiougliancaldo@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> Birrificio Ugliancaldo. <span data-i18n="footer.rights">Tutti i Diritti
+                        Riservati</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

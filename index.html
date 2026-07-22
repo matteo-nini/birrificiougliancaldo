@@ -26,6 +26,7 @@
           <ul class="nav-links">
             <li><a href="index.html" data-i18n="nav.home">Home</a></li>
             <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+            <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
             <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
             <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
           </ul>
@@ -50,6 +51,7 @@
       <ul>
         <li><a href="index.html" data-i18n="nav.home">Home</a></li>
         <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+        <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
         <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
         <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
       </ul>
@@ -62,57 +64,50 @@
 
   <main>
 
-    <!-- Hero -->
+    <!-- Hero: full-bleed real photography, the label at browser scale -->
     <section class="hero" aria-label="Hero">
+      <div class="carousel" data-interval="6500" role="region" aria-label="Galleria immagini">
+        <div class="carousel-slide">
+          <img src="public/img/hero/village.jpg" alt="Le birre Ugliancaldo con il borgo di Ugliancaldo sullo sfondo"
+            loading="eager" />
+        </div>
+        <div class="carousel-slide">
+          <img src="public/img/hero/ivy.jpg" alt="Le birre Ugliancaldo tra l'edera" loading="lazy" />
+        </div>
+        <div class="carousel-slide">
+          <img src="public/img/hero/millstone.jpg" alt="Le birre Ugliancaldo su un antico frantoio in pietra"
+            loading="lazy" />
+        </div>
 
-      <div class="hero-left">
-        <div class="hero-left-inner">
-          <img class="hero-logo" src="public/logo-birrificio-ugliancaldo.png" alt="Logo Birrificio Ugliancaldo" />
-          <h1 class="hero-title">Birrificio Ugliancaldo</h1>
-          <p class="hero-sub">Birre artigianali dal cuore delle Alpi Apuane</p>
-          <div class="hero-cta">
-            <a href="beers.html" class="btn btn-primary btn-lg" data-i18n="home.cta">Scopri le nostre birre</a>
-          </div>
+        <button class="carousel-btn prev" aria-label="Immagine precedente">
+          <svg viewBox="0 0 24 24">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <button class="carousel-btn next" aria-label="Immagine successiva">
+          <svg viewBox="0 0 24 24">
+            <polyline points="9 6 15 12 9 18" />
+          </svg>
+        </button>
+
+        <div class="carousel-dots" aria-hidden="true">
+          <button class="carousel-dot" aria-label="Immagine 1"></button>
+          <button class="carousel-dot" aria-label="Immagine 2"></button>
+          <button class="carousel-dot" aria-label="Immagine 3"></button>
         </div>
       </div>
 
-      <div class="hero-divider" aria-hidden="true">
-        <img src="public/textures/divider-texture.svg" alt="" />
-      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-      <div class="hero-right">
-        <div class="carousel" data-interval="6000" role="region" aria-label="Galleria immagini">
-          <div class="carousel-slide">
-            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/v1747505093/beers_bg_ugliancaldo.jpg"
-              alt="Birre Ugliancaldo" loading="eager" />
-          </div>
-          <div class="carousel-slide">
-            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/v1747505093/beers_bg_flowers.jpg"
-              alt="Birre Ugliancaldo tra i fiori" loading="lazy" />
-          </div>
-          <div class="carousel-slide">
-            <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/v1747505093/beers_bg_wall.jpg"
-              alt="Birre Ugliancaldo sul muro" loading="lazy" />
-          </div>
-
-          <button class="carousel-btn prev" aria-label="Immagine precedente">
-            <svg viewBox="0 0 24 24">
-              <polyline points="15 18 9 12 15 6" />
-            </svg>
-          </button>
-          <button class="carousel-btn next" aria-label="Immagine successiva">
-            <svg viewBox="0 0 24 24">
-              <polyline points="9 6 15 12 9 18" />
-            </svg>
-          </button>
-
-          <div class="carousel-dots" aria-hidden="true">
-            <button class="carousel-dot" aria-label="Immagine 1"></button>
-            <button class="carousel-dot" aria-label="Immagine 2"></button>
-            <button class="carousel-dot" aria-label="Immagine 3"></button>
-          </div>
+      <div class="hero-content">
+        <img class="hero-logo" src="public/logo-birrificio-ugliancaldo.png" alt="Logo Birrificio Ugliancaldo" />
+        <h1 class="hero-title">Birrificio Ugliancaldo</h1>
+        <p class="hero-sub">Birre artigianali dal cuore delle Alpi Apuane</p>
+        <div class="hero-cta">
+          <a href="beers.html" class="btn btn-primary btn-lg" data-i18n="home.cta">Scopri le nostre birre</a>
+          <a href="agriturismo.html" class="btn btn-outline btn-lg" data-i18n="home.agriturismo.cta">Scopri
+            l'Agriturismo</a>
         </div>
-        <div class="hero-overlay" aria-hidden="true"></div>
       </div>
 
       <div class="scroll-arrow" aria-hidden="true">
@@ -125,11 +120,11 @@
     </section>
 
     <!-- Intro -->
-    <section id="intro" class="bg-white">
+    <section id="intro" class="bg-paper">
       <div class="container text-center">
         <div class="reveal">
           <h2 class="section-title" data-i18n="home.intro.title">Benvenuti al Birrificio Ugliancaldo</h2>
-          <p style="max-width:700px;margin:1rem auto 2rem;font-size:1.05rem;color:var(--gray-700);line-height:1.8;"
+          <p style="max-width:700px;margin:1rem auto 2rem;font-size:1.05rem;color:var(--ink-soft);line-height:1.8;"
             data-i18n="home.intro.text">
             Immerso nel pittoresco Parco delle Apuane…
           </p>
@@ -139,7 +134,7 @@
     </section>
 
     <!-- Featured Beers -->
-    <section class="bg-gray">
+    <section class="bg-stone">
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title" data-i18n="home.featured.title">Le Nostre Birre Signature</h2>
@@ -147,10 +142,9 @@
         </div>
 
         <div class="beer-preview-grid">
-          <a href="beers.html#salvan" class="beer-preview reveal delay-1">
-            <div class="beer-preview-img" style="background:#8d453b;">
-              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Salvan"
-                loading="lazy" />
+          <a href="beers.html#salvan" class="beer-preview reveal delay-1" style="--beer-color:var(--salvan);">
+            <div class="beer-preview-img">
+              <img src="public/img/beers/salvan.jpg" alt="Salván" loading="lazy" />
             </div>
             <div class="beer-preview-info">
               <div class="beer-preview-name" data-i18n="beer.salvan.name">Salvan</div>
@@ -158,10 +152,9 @@
             </div>
           </a>
 
-          <a href="beers.html#mazzolesa" class="beer-preview reveal delay-2">
-            <div class="beer-preview-img" style="background:#72b380;">
-              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/mazzolesa_bg_rock.jpg" alt="Mazzolesa"
-                loading="lazy" />
+          <a href="beers.html#mazzolesa" class="beer-preview reveal delay-2" style="--beer-color:var(--mazzolesa);">
+            <div class="beer-preview-img">
+              <img src="public/img/beers/mazzolesa.jpg" alt="Mazzolesa" loading="lazy" />
             </div>
             <div class="beer-preview-info">
               <div class="beer-preview-name" data-i18n="beer.mazzolesa.name">Mazzolesa</div>
@@ -169,10 +162,9 @@
             </div>
           </a>
 
-          <a href="beers.html#canalata" class="beer-preview reveal delay-2">
-            <div class="beer-preview-img" style="background:#eac657;">
-              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/canalata_bg_rock.jpg" alt="Canalata"
-                loading="lazy" />
+          <a href="beers.html#canalata" class="beer-preview reveal delay-2" style="--beer-color:var(--canalata);">
+            <div class="beer-preview-img">
+              <img src="public/img/beers/canalata.jpg" alt="Canalata" loading="lazy" />
             </div>
             <div class="beer-preview-info">
               <div class="beer-preview-name" data-i18n="beer.canalata.name">Canalata</div>
@@ -180,10 +172,9 @@
             </div>
           </a>
 
-          <a href="beers.html#cambra" class="beer-preview reveal delay-3">
-            <div class="beer-preview-img" style="background:#d67745;">
-              <img src="https://res.cloudinary.com/dpzex8n4u/image/upload/salvan_bg_rock.jpg" alt="Cambra"
-                loading="lazy" />
+          <a href="beers.html#cambra" class="beer-preview reveal delay-3" style="--beer-color:var(--cambra);">
+            <div class="beer-preview-img">
+              <img src="public/img/beers/cambra.jpg" alt="Cambra" loading="lazy" />
             </div>
             <div class="beer-preview-info">
               <div class="beer-preview-name" data-i18n="beer.cambra.name">Cambra</div>
@@ -198,8 +189,29 @@
       </div>
     </section>
 
+    <!-- Agriturismo teaser -->
+    <section class="bg-dark">
+      <div class="container">
+        <div class="two-col">
+          <div class="reveal-left">
+            <h2 class="section-title" data-i18n="home.agriturismo.title">Fermati a Dormire</h2>
+            <p style="color:rgba(255,255,255,0.78);font-size:1.05rem;line-height:1.8;max-width:52ch;"
+              data-i18n="home.agriturismo.text">
+              Accanto al birrificio, il nostro piccolo agriturismo di famiglia ti aspetta per un soggiorno lento tra
+              le Alpi Apuane.
+            </p>
+            <a href="agriturismo.html" class="btn btn-outline" style="margin-top:1.5rem;"
+              data-i18n="home.agriturismo.cta">Scopri l'Agriturismo</a>
+          </div>
+          <div class="reveal-right">
+            <img src="public/img/hero/village.jpg" alt="Il borgo di Ugliancaldo" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Location -->
-    <section class="bg-white">
+    <section class="bg-paper">
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title" data-i18n="home.location.title">Visita il Nostro Birrificio</h2>
@@ -231,9 +243,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 8c0-3.3 2.7-6 6-6s6 2.7 6 6c0 2.2-1.2 4.2-3 5.3V20a3 3 0 0 1-6 0v-6.7C6.2 12.2 5 10.2 5 8z" />
-            </svg>
+            <img src="public/logo-birrificio-ugliancaldo.png" alt="" aria-hidden="true" />
             <span>Birrificio Ugliancaldo</span>
           </div>
           <p class="footer-desc" data-i18n="footer.desc">Birrificio artigianale nel Parco delle Apuane.</p>
@@ -258,6 +268,7 @@
           <ul class="footer-links">
             <li><a href="index.html" data-i18n="nav.home">Home</a></li>
             <li><a href="beers.html" data-i18n="nav.beers">Le nostre birre</a></li>
+            <li><a href="agriturismo.html" data-i18n="nav.agriturismo">Agriturismo</a></li>
             <li><a href="about.html" data-i18n="nav.about">Chi siamo</a></li>
             <li><a href="visit.html" data-i18n="nav.visit">Visita</a></li>
           </ul>
